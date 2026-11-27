@@ -1,5 +1,5 @@
 {
-  "name": "ibkr-app",
+  "name": "ibkr-statements-processor",
   "version": "1.0.0",
   "description": "A local web app that imports Interactive Brokers monthly CSV statements, parses and color-codes them, stores everything in a local database, and lets you view your data from any device on your home network.",
   "main": "colorizer.js",
@@ -119,13 +119,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kongoly/ibkr-statement-processor.git"
+    "url": "git+https://github.com/kongoly/IBKR-Statements-Processor.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/kongoly/ibkr-statement-processor/issues"
+    "url": "https://github.com/kongoly/IBKR-Statements-Processor/issues"
   },
-  "homepage": "https://github.com/kongoly/ibkr-statement-processor#readme"
+  "homepage": "https://github.com/kongoly/IBKR-Statements-Processor#readme"
 }
